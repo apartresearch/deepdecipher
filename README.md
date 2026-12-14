@@ -5,9 +5,9 @@
 Paper: [Accessing and Investigating Neuron Activation in Large Language Models](https://arxiv.org/abs/2310.01870)
 
 
-Website available [here](deepdecipher.org).
+**The hosted website and API are offline.** They ran at deepdecipher.org, a domain Apart Research no longer holds, so anything served at that address now is not this project. To use DeepDecipher, run the server yourself.
 Contributers, see [below](#contributor-setup) for a setup guide.
-See [the data available](#data-available-per-neuron) through the [official API](deepdecipher.org/doc).
+See [the data available](#data-available-per-neuron) through the API.
 
 **DeepDecipher** is a package that exposes methods to generate information from arbitrary [HookedTransformer classes](https://github.com/neelnanda-io/TransformerLens/blob/3cd943628b5c415585c8ef100f65989f6adc7f75/transformer_lens/HookedTransformer.py#L48), scrape existing databases of information about neurons within the field of mechanistic interpretability, search over neuron stores generated from [the Neuron2Graph package](https://github.com/apartresearch/neuron2graph), and set up a server with an API and a server with a UI that interfaces with the API.
 
